@@ -5,14 +5,14 @@ sudo apt-get install ola-conf-plugins
 Now you could need to add a udev rule (to have permissions on the device):
 sudo gedit /etc/udev/rules.d/30-ftdidmx.rules
 
-#KERNEL=="ttyUSB*", MODE="0666" 
+`#KERNEL=="ttyUSB*", MODE="0666" `
 
-# standard converter FTDI
-#SYSFS{idVendor}=="0403", MODE="666", GROUP="plugdev"
+`# standard converter FTDI`
+`#SYSFS{idVendor}=="0403", MODE="666", GROUP="plugdev"`
 
-#ola 
+`#ola `
 
-SUBSYSTEM=="usb|usb_device", ACTION=="add", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", GROUP="plugdev"
+`SUBSYSTEM=="usb|usb_device", ACTION=="add", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", GROUP="plugdev"`
 
 Disable all plugins in var/lib/ola/conf except of artnet and ftdi!!!
 
