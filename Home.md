@@ -4,6 +4,9 @@ sudo apt-get install libftdi-dev
 
 sudo apt-get install ola-conf-plugins
 
+To start,stop and restart Ola...
+sudo /etc/init.d/olad restart
+
 Now you could need to add a udev rule (to have permissions on the device):
 
 sudo gedit /etc/udev/rules.d/30-ftdidmx.rules
