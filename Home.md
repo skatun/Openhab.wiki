@@ -9,6 +9,10 @@ sudo /etc/init.d/olad restart
 
 Now you could need to add a udev rule (to have permissions on the device):
 
+
+https://wiki.debian.org/HowToIdentifyADevice/USB
+
+
 sudo gedit /etc/udev/rules.d/30-ftdidmx.rules
 
 `#KERNEL=="ttyUSB*", MODE="0666" `
@@ -17,8 +21,6 @@ sudo gedit /etc/udev/rules.d/30-ftdidmx.rules
 `#SYSFS{idVendor}=="0403", MODE="666", GROUP="plugdev"`
 
 `#ola `
-
-
 
 `SUBSYSTEM=="usb|usb_device", ACTION=="add", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", GROUP="plugdev"`
 
