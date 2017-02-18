@@ -1,0 +1,1 @@
+sudo nano /usr/lib/systemd/system/openhab2.service
