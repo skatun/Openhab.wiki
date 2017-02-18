@@ -1,1 +1,16 @@
 sudo nano /usr/lib/systemd/system/openhab2.service
+
+[Unit]
+Description=Open Lightning Architecture Daemon
+After=network.target
+
+[Service]
+ExecStartPre=/bin/mkdir -p /etc/ola
+ExecStart=/usr/bin/olad --config-dir /etc/ola
+Type=simple
+User=ola
+Restart=always
+RestartSec=0
+
+[Install]
+WantedBy=multi-user.target
