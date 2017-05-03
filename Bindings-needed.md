@@ -1,4 +1,7 @@
-sudo apt-get install openhab-addon-binding-http
-Force the openhab user to get right settings...
+USer paperUI to install bindings
 
-sudo chown -hR openhab:openhab /usr/share/openhab
+javascript(for hue motion)
+json(for hue motion)
+netatmo (for temperature and CO2)
+GPIO( to control relays)
+
