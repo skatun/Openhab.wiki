@@ -10,3 +10,5 @@ https://community.openhab.org/t/sendcommand-documentation/9534
 https://community.openhab.org/t/philips-hue-motion-sensor-in-oh2/18869
 
 https://community.openhab.org/t/speedtest-cli-internet-up-downlink-measurement-integration/7611/91
+
+https://community.openhab.org/t/performance-of-hue-rules-with-rpi-3/26527/5
