@@ -2,7 +2,8 @@ sudo nano /usr/lib/systemd/system/openhab2.service
 sudo nano /usr/lib/systemd/system/olad.service
 
 
-OLAD service file
+OLAD service file:
+
 # based on examples found at
 # https://learn.adafruit.com/running-programs-automatically-on-your-tiny-computer/systemd-writing-and-enabling-a-service
 # https://medium.com/@johannes_gehrs/getting-started-with-systemd-on-debian-jessie-e024758ca63d
@@ -46,4 +47,5 @@ Restart=always
 [Install]
 # start with system.
 WantedBy=multi-user.target
+
 Alias=olad.service
