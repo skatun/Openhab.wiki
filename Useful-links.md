@@ -1,4 +1,4 @@
-Tutorials:
+# Tutorials
 Groups:
 https://community.openhab.org/t/design-pattern-working-with-groups-in-rules/20512/12
 
