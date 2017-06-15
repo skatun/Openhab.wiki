@@ -1,3 +1,8 @@
+Tutorials:
+Groups:
+https://community.openhab.org/t/design-pattern-working-with-groups-in-rules/20512/12
+
+
 Top 100 videos: 
 http://meta-guide.com/videography/100-best-openhab-videos
 
