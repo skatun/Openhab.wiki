@@ -20,3 +20,6 @@
 # Notifications
 
 # TV
+
+#Time of the day
+https://community.openhab.org/t/design-pattern-time-of-day/15407/5
