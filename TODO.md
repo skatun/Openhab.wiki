@@ -24,7 +24,7 @@ https://community.openhab.org/t/tutorial-for-heating-generic-rule/25514
 # TV
 http://docs.openhab.org/addons/bindings/samsungtv/readme.html
 
-#Time of the day
+# Time of the day
 https://community.openhab.org/t/design-pattern-time-of-day/15407/5
 
 # Power consumption
