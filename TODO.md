@@ -23,3 +23,6 @@
 
 #Time of the day
 https://community.openhab.org/t/design-pattern-time-of-day/15407/5
+
+# Power consumption
+https://community.openhab.org/t/power-consumption-of-lights-and-more/15642
