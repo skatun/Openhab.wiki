@@ -1,6 +1,7 @@
 # MIFLORA
 
 # Presence
+https://community.openhab.org/t/several-button-pressed-in-gui-on-1-line/24469
 
 # Persistence
 [https://community.openhab.org/t/design-pattern-group-based-persistence/15098](https://community.openhab.org/t/design-pattern-group-based-persistence/15098)
