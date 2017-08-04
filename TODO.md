@@ -8,6 +8,7 @@
 # MQTT
 
 # Heating
+https://community.openhab.org/t/tutorial-for-heating-generic-rule/25514
 
 # Modbus
 
