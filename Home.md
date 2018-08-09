@@ -1,3 +1,15 @@
+
+If you want to login as root using SSH or WinSCP you need to edit the config of SSHD, do this:
+
+Login, and edit this file: sudo nano /etc/ssh/sshd_config
+Find this line: PermitRootLogin without-password
+Edit: PermitRootLogin yes
+Close and save file
+reboot or restart sshd service using: /etc/init.d/ssh restart
+Set a root password if there isn't one already: sudo passwd root
+
+
+
 use this wiki to install [OLA](https://wiki.openlighting.org/index.php/OLA_Debian_/_Ubuntu)
 
 sudo apt-get install libftdi-dev
